@@ -1,0 +1,90 @@
+[
+  {
+    "player": "Djigui Diarra",
+    "new_ref": 30001,
+    "template_ref": 14939,
+    "source_record": 207,
+    "entry_index": 0,
+    "metadata_hex": "01000100"
+  },
+  {
+    "player": "Mohamed Hussein",
+    "new_ref": 30002,
+    "template_ref": 15462,
+    "source_record": 208,
+    "entry_index": 1,
+    "metadata_hex": "03010100"
+  },
+  {
+    "player": "Bakari Mwamnyeto",
+    "new_ref": 30003,
+    "template_ref": 7307,
+    "source_record": 208,
+    "entry_index": 3,
+    "metadata_hex": "04030300"
+  },
+  {
+    "player": "Oumar Comara",
+    "new_ref": 30004,
+    "template_ref": 16288,
+    "source_record": 209,
+    "entry_index": 4,
+    "metadata_hex": "05050100"
+  },
+  {
+    "player": "Yao Kouassi",
+    "new_ref": 30005,
+    "template_ref": 15932,
+    "source_record": 141,
+    "entry_index": 2,
+    "metadata_hex": "02023100"
+  },
+  {
+    "player": "Mudathir Yahya",
+    "new_ref": 30006,
+    "template_ref": 1498,
+    "source_record": 209,
+    "entry_index": 13,
+    "metadata_hex": "140b0000"
+  },
+  {
+    "player": "Duke Abuya",
+    "new_ref": 30007,
+    "template_ref": 17763,
+    "source_record": 209,
+    "entry_index": 7,
+    "metadata_hex": "08122100"
+  },
+  {
+    "player": "Stephane Aziz Ki",
+    "new_ref": 30008,
+    "template_ref": 7957,
+    "source_record": 164,
+    "entry_index": 9,
+    "metadata_hex": "07123d00"
+  },
+  {
+    "player": "Maxi Mpia Nzengeli",
+    "new_ref": 30009,
+    "template_ref": 16320,
+    "source_record": 207,
+    "entry_index": 8,
+    "metadata_hex": "07110100"
+  },
+  {
+    "player": "Peter Shalulile",
+    "new_ref": 30010,
+    "template_ref": 17196,
+    "source_record": 208,
+    "entry_index": 20,
+    "metadata_hex": "0c130000"
+  },
+  {
+    "player": "Clement Mzize",
+    "new_ref": 30011,
+    "template_ref": 12027,
+    "source_record": 141,
+    "entry_index": 7,
+    "metadata_hex": "0a100f00"
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "new_player": "Djigui Diarra",
+    "position": "GK",
+    "template_ref": 14939,
+    "template_record": 3315,
+    "new_player_ref": 30001
+  },
+  {
+    "new_player": "Mohamed Hussein",
+    "position": "LB",
+    "template_ref": 15462,
+    "template_record": 3593,
+    "new_player_ref": 30002
+  },
+  {
+    "new_player": "Bakari Mwamnyeto",
+    "position": "CB",
+    "template_ref": 7307,
+    "template_record": 1137,
+    "new_player_ref": 30003
+  },
+  {
+    "new_player": "Oumar Comara",
+    "position": "CB",
+    "template_ref": 16288,
+    "template_record": 4085,
+    "new_player_ref": 30004
+  },
+  {
+    "new_player": "Yao Kouassi",
+    "position": "RB",
+    "template_ref": 15932,
+    "template_record": 3958,
+    "new_player_ref": 30005
+  },
+  {
+    "new_player": "Mudathir Yahya",
+    "position": "CM",
+    "template_ref": 1498,
+    "template_record": 202,
+    "new_player_ref": 30006
+  },
+  {
+    "new_player": "Duke Abuya",
+    "position": "CM",
+    "template_ref": 17763,
+    "template_record": 5138,
+    "new_player_ref": 30007
+  },
+  {
+    "new_player": "Stephane Aziz Ki",
+    "position": "AM",
+    "template_ref": 7957,
+    "template_record": 1319,
+    "new_player_ref": 30008
+  },
+  {
+    "new_player": "Maxi Mpia Nzengeli",
+    "position": "LW",
+    "template_ref": 16320,
+    "template_record": 4111,
+    "new_player_ref": 30009
+  },
+  {
+    "new_player": "Peter Shalulile",
+    "position": "ST",
+    "template_ref": 17196,
+    "template_record": 4571,
+    "new_player_ref": 30010
+  },
+  {
+    "new_player": "Clement Mzize",
+    "position": "RW",
+    "template_ref": 12027,
+    "template_record": 2103,
+    "new_player_ref": 30011
+  }
+]
